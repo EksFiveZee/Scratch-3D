@@ -63,6 +63,49 @@ header{
     padding: 0;
     list-style-type: none;
 }
+
+/* Make UI hierarchy + 3D hierarchy + creation menu more compact */
+.hierarchy-container{
+    height: 100%;
+}
+
+.inspector h4{
+    font-size: 14px;
+}
+
+.objects-div{
+    gap: 8px;
+}
+
+.object-button{
+    margin: 12px;
+    width: 54px;
+    height: 54px;
+}
+
+.object-delete-img img{
+    height: 32px;
+}
+
+.object-delete-button{
+    width: 22px;
+    height: 22px;
+    transform: translate(38px, -9px);
+}
+
+.add-menu-mask{
+    margin-left: -52px;
+    margin-bottom: 36px;
+}
+
+.add-menu{
+    transform: translateY(120px);
+    transition: all 0.25s ease-out;
+}
+
+.add-menu button{
+    padding: 4px;
+}
 .tab{
     display: inline-block;
     height: 100%;
@@ -150,6 +193,34 @@ header{
     margin-top: 0;
     border: solid #bbbbbb 2px;
     border-radius: 10px;
+}
+
+/* Responsive layout: better adaptation on narrow/odd PC windows */
+@media (max-width: 1200px) {
+    .editor{
+        flex-direction: column;
+        min-height: 600px;
+        height: auto;
+    }
+    .left{
+        width: 100%;
+        min-width: 0;
+        flex: 0 0 auto;
+    }
+    .right{
+        width: 100%;
+        height: auto;
+        flex: 1 1 auto;
+    }
+    #scene-canvas{
+        width: calc(100% - 40px);
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    .bottom{
+        margin-left: 20px;
+        margin-right: 20px;
+    }
 }
 .bottom{
     background-color: white;
