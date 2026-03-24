@@ -12,17 +12,17 @@ Later, you can export your project to an executable with the electron and phoneg
 ### to do:
 
 - Finish Blockly Modification and blocks_javascript.js
-- Implément UI scene editor
+- Implement UI Scene Editor
 - Finish Hierarchy and Inspector
-- Implément 3D Editor
-- Implément Paint Editor
-- Implément Texturing Editor
-- Implément Physic
-- Implément Sounds
-- Implément Animations
-- Implément Custom Procedure
-- Implément Web Request
-- Implément FPS exemple
-- Implément Simple Multiplayer
-- Implément Save and Build
-- Implément auther languages
+- Implement 3D Editor
+- Implement Paint Editor
+- Implement Texturing Editor
+- Implement Physics
+- Implement Sounds
+- Implement Animations
+- Implement Custom Procedures
+- Implement Web Requests
+- Implement FPS Example
+- Implement Simple Multiplayer
+- Implement Save and Build
+- Implement Other Languages
